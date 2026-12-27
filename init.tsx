@@ -33,7 +33,8 @@ const inputManager = CreateManager({
 	[Context.UI]: {
 		[Input.Start]: Trigger.Selector([
 			Trigger.KeyDown(KeyName.Return),
-			Trigger.ButtonDown(ButtonName.Start)
+			Trigger.ButtonDown(ButtonName.Start),
+			Trigger.ButtonDown(ButtonName.A)
 		]),
 	}
 });
